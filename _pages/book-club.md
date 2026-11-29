@@ -14,7 +14,7 @@ We are reading [Ontology Pipeline](https://www.ontologypipeline.com/) by [Jessic
 
 {% include figure.liquid path="assets/img/ontology_pipeline.png" class="img-fluid rounded z-depth-1"%}
 
-If you would like to join this iteration of the book club (and be added to meeting invites), please message or email me.
+This iteration of book club is for the dbt community & analytics engineers who want to learn about ontologies and knowledge management... and maybe figure out how to implement learnings from this book in the dbt framework.
 
 ## Meeting Details
 

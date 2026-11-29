@@ -54,7 +54,7 @@ cv:
       - institution: University of Illinois at Urbana-Champaign
         location: Champaign, IL, USA
         url: https://ischool.illinois.edu/
-        area: Information Management
+        area: "Focus: Information Management"
         studyType: Master of Science, Library & Information Science (MSLIS)
         start_date: 2018
         end_date: 2020
@@ -78,9 +78,10 @@ cv:
         location: remote
         start_date: May 2025
         end_date: present
-        summary: Building dbt projects for public health initiatives and Health & Human Services organizations
+        summary: Building sustainable data strategies & systems for public health initiatives and Health & Human Services organizations
         highlights:
-          - Monitoring data quality for the NYHER program at New York State Department of Health
+          - Building dbt projects to monitor data quality at New York State Department of Health
+          - Teaching data & computational skills (Carpentries workshops!) to professionals at the Colorado Department of Public Health & Environment
 
       - company: BU Spark!
         url: https://www.bu.edu/spark/
@@ -88,7 +89,9 @@ cv:
         location: remote
         start_date: Jan 2025
         end_date: present
-        summary: Mentoring and providing support to student teams at BU Spark! working on public interest projects. I also teach a git/Github workshop each semester as the students kick off their projects.
+        summary: Mentoring and providing support to student teams at BU Spark! working on public interest projects. 
+        highlights:
+          - I teach a git/Github workshop each semester as the students kick off their projects.
 
       - company: Analytics8
         url: https://www.analytics8.com/
@@ -247,6 +250,12 @@ cv:
           - The Correlates of War datasets are used as an illustrative example to show how the normalization process results in a design with greater data reusability, while check constraints and foreign key constraints can improve data quality.
 
     Certificates:
+      - name: dbt Developer
+        date: 2026
+        issuer: dbt Labs
+        url: https://credentials.getdbt.com/42ec043b-1d99-4a62-b09c-f428de85d679#acc.qoXPmTFv
+        icon: fa-solid fa-fan
+
       - name: dbt Cloud Administrator
         date: 2025
         issuer: dbt Labs

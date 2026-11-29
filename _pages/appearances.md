@@ -8,19 +8,21 @@ date: 2026-01-25
 
 ## Upcoming
 
-#### [Attendee] Helsinki Data Week
-2026 October 27-30
-
-- I'm very excited to be traveling to Finland to attend Helsinki Data Week for the first time ever!
+`¯\_(ツ)_/¯`
 
 ---
 
 ## 2026
 
+#### [Attendee] Helsinki Data Week
+2026 October 27-30
+
+- I attended [Helsinki Data Week](https://www.helsinkidataweek.fi/) for the first time, and had an amazing time!
+
 #### [Speaker] dbt Summit
 2026 September 15-18
 
-- I facilitated a peer exchange called "Building dbt projects in rough terrain: creating a trailguide for dbt pioneers", along with my Ratio PBC colleague Eric Guroff. Learn more about the session [here](https://www.getdbt.com/dbt-summit/sessions/building-dbt-projects-in-rough-terrain-creating-a-trailguide-for-dbt-pioneers)
+- I facilitated a peer exchange called "Building dbt projects in rough terrain: creating a trailguide for dbt pioneers", along with my Ratio PBC colleague Eric Guroff.
 
 #### [Attendee] Out-of-Pocket Data Camp
 2026 June 25-26
